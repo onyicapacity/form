@@ -1,0 +1,20 @@
+.error {
+            color: red;
+            font-weight: bold;
+            display: none; /* Hidden by default */
+        }
+        .match {
+            color: green;
+            font-weight: bold;
+            display: none; /* Hidden by default */
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .submit {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: rgb(255, 255, 255);
+            border: none;
+            cursor: pointer;
+        }

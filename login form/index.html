@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../login form/registration form/index.css">
+</head>
+<body>
+    
+    <h2> TO-DO-APP</h2>
+ 
+    <input type="text" id="taskinput" placeholder="Enter Task"/>
+    <button id="addtask">Add Task</button>
+    <ul id="tasklist"></ul>
+
+<h2>Registration Form</h2>
+    <form id="registrationForm">
+      <input type="text" id="username" placeholder="Enter username" />
+      <input type="email" id="email" placeholder="Enter email" />
+      <input type="password" id="password" placeholder="Enter password" />
+
+      <button type="submit">Register</button>
+    </form>
+
+    <p id="message"></p>
+
+     <form id="registrationForm" onsubmit="return validateForm(event)">
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+        </div>
+        <div class="form-group">
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password" onkeyup="checkPasswordMatch()" required>
+            <span id="error_message" class="error">Passwords do not match!</span>
+            <span id="match_message" class="match">Passwords match!</span>
+        </div>
+        <button type="submit" class="submit">Submit</button>
+    </form>
+
+
+
+    <script src="script.js"></script>
+
+
+      
+
+    
+</body>
+</html>
