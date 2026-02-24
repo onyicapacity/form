@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="../Strings doc/index.css"> -->
+</head>
+<body>
+    
+    <h1>Displaying Full Name</h1>
+    <p>The full name will be displayed here using both methods.</p>
+    
+    <!-- An HTML element to display output using concatenation -->
+    <div id="outputConcatenation"></div>
+    
+    <!-- An HTML element to display output using template literals -->
+    <div id="outputTemplateLiterals"></div>
+
+    
+
+    <!-- <script>
+        // 1. Ask the user for their first and last name using prompt()
+        const firstName = prompt("Please enter your first name:");
+        const lastName = prompt("Please enter your last name:");
+
+        // Ensure names were entered before proceeding
+        if (firstName !== null && lastName !== null) {
+
+            // (a) Display the full name using Concatenation
+            const fullNameConcatenation = "Full Name (Concatenation): " + firstName + " " + lastName;
+            
+            // Display using an alert box
+            alert(fullNameConcatenation);
+            
+            // Display in the HTML element
+            document.getElementById("outputConcatenation").innerHTML = "<p>" + fullNameConcatenation + "</p>";
+
+            // (b) Display the full name using Template Literals
+            const fullNameTemplateLiterals = `Full Name (Template Literals): ${firstName} ${lastName}`;
+
+            // Display using an alert box
+            alert(fullNameTemplateLiterals);
+
+            // Display in the HTML element
+            document.getElementById("outputTemplateLiterals").innerHTML = "<p>" + fullNameTemplateLiterals + "</p>";
+
+        } else {
+            alert("Names were not entered. Cannot display the full name.");
+
+        }
+    </script> -->
+      <h2>Age Classifier</h2>
+    <input type="number" id="ageInput" placeholder="Enter your age">
+    <button onclick="checkAge()">Submit</button>
+    <p id="result"></p>
+<!-- 
+    <script>
+        function checkAge() {
+            let age = document.getElementById("ageInput").value;
+            let result = "";
+            if (age < 13) {
+                result = "You are a child";
+            } else if (age >= 13 && age <= 19) {
+                result = "You are a teenager";
+            } else {
+                result = "You are an adult";
+            }
+            document.getElementById("result").innerHTML = result;
+        }
+    </script> -->
+
+     <h1>Output of Java Programs (Static HTML)</h1>
+
+    <h2>Numbers from 1 to 10:</h2>
+    <p>
+        1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10
+    </p>
+
+    <h2>Even numbers between 1 and 10:</h2>
+    <p>
+        2<br>4<br>6<br>8<br>10
+    </p>
+
+    <!-- <h2>Enter Your Name</h2>
+    <form action="GreetingServlet" method="POST">
+        <label for="userName">Name:</label>
+        <input type="text" id="userName" name="userName">
+        <input type="submit" value="Say Hello"> -->
+
+        
+<p id="greetingOutput"></p>
+<p id="greetingOutput"></p>
+
+<script>
+  const greetArrow = (name) => {
+    return "Hello, " + name + "!";
+  };
+
+  // Call the function and update the HTML element
+  document.getElementById("greetingOutput").innerText = greetArrow("AI Assistant");
+</script>
+
+ <h1>Click the button to add two numbers</h1>
+    <!-- Button to trigger the JavaScript functions -->
+    <button onclick="calculateAndDisplaySum()">Calculate Sum</button>
+    
+        <h1>Understanding Variable Scope in Java</h1>
+    <p>Open the browser's developer console (F12, then Console tab) to see the Java program's output. The Java code itself runs on the server/JVM, not in the browser.</p>
+
+<!-- Button 1: Alert Function -->
+    <button id="alertButton">Click Me</button>
+
+    <hr>
+
+    <!-- Button 2 & 3: List Manipulation -->
+    <button id="addItemButton">Add Item</button>
+    <button id="removeItemButton">Remove Item</button>
+
+    <ul id="itemList">
+        <li>Initial Item 1</li>
+        <li>Initial Item 2</li>
+    </ul>
+    
+    <script src="../Strings doc/index.js"></script>
+</body>
+</html>
